@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VR Stack
+Comment=Manage and update Linux VR dependencies (xrizer, Proton, umu, WayVR)
+Exec=@BIN@
+Icon=applications-games
+Terminal=false
+Categories=Game;Utility;
+Keywords=VR;OpenXR;Proton;xrizer;WiVRn;
+StartupNotify=true

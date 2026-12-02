@@ -1,0 +1,3 @@
+#!/bin/sh
+here="$(dirname "$(realpath "$0")")"
+PYTHONPATH="$here/..${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m vrstack "$@"
